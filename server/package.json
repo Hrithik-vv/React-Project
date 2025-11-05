@@ -1,0 +1,12 @@
+{
+  "name": "movieverse-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "razorpay": "^2.9.6"
+  }
+}

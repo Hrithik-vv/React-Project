@@ -1,0 +1,2 @@
+/* Entry CSS for Vite to import — re-uses existing styles.css */
+@import './styles.css';

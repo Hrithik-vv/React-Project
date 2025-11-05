@@ -1,0 +1,107 @@
+/* Basic global styles for MovieVerse — feel free to expand or replace with Tailwind/etc. */
+:root{
+	--bg: #0f172a; /* slate-900 */
+	--card: #0b1220;
+	--muted: #9ca3af;
+	--accent: #06b6d4; /* cyan-500 */
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+	margin:0;
+	font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+	background:linear-gradient(180deg,var(--bg),#020617);
+	color:#e6eef8;
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+
+a{color:var(--accent)}
+
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 4px 14px rgba(2,6,23,0.6)}
+
+/* small utility classes used across the app */
+.p-4{padding:1rem}
+.mb-4{margin-bottom:1rem}
+.text-xl{font-size:1.125rem}
+.text-2xl{font-size:1.5rem}
+
+/* minimal responsive image helper */
+img{max-width:100%;height:auto;display:block}
+
+/* Utility classes used by components */
+.grid{display:grid}
+.grid-cols-3{grid-template-columns:repeat(3,1fr)}
+.gap-4{gap:1rem}
+.w-full{width:100%}
+.h-60{height:15rem}
+.object-cover{object-fit:cover}
+.rounded{border-radius:8px}
+.shadow{box-shadow:0 6px 18px rgba(2,6,23,0.5)}
+.border{border:1px solid rgba(255,255,255,0.06)}
+
+.btn{display:inline-block;background:var(--accent);color:#041025;padding:0.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:600}
+.btn:hover{opacity:0.95}
+
+.hero{padding:3rem 0}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-title{font-size:2rem;margin:0 0 0.5rem}
+.hero-sub{color:var(--muted);margin-bottom:1rem}
+.hero-actions{display:flex;gap:1rem;align-items:center}
+.search-input{padding:0.6rem 0.8rem;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:inherit;min-width:220px}
+.hero-illustration{flex:0 0 420px}
+
+@media (max-width:900px){
+	.hero-inner{flex-direction:column}
+	.grid-cols-3{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Header / Navbar styles */
+.site-header{background:linear-gradient(90deg,#071028, #081427);color:#fff;padding:0.6rem 0;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:0.6rem;cursor:pointer}
+.logo{font-size:1.6rem}
+.brand-name{font-weight:700;font-size:1.1rem}
+.header-search{display:flex;gap:0.5rem;align-items:center}
+.header-search input{padding:0.5rem 0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:inherit;min-width:260px}
+.nav-links{display:flex;gap:0.75rem;align-items:center}
+.nav-links a{color:inherit;text-decoration:none;padding:0.35rem 0.5rem}
+.link-button{background:none;border:none;color:inherit;cursor:pointer}
+
+@media (max-width:800px){
+	.header-inner{flex-direction:column;align-items:stretch}
+	.header-search{order:3;justify-content:space-between}
+	.nav-links{order:2;justify-content:flex-end}
+	.header-search input{min-width:120px}
+}
+
+/* Footer styles */
+.site-footer{background:#031224;color:#9fb6c3;padding:1.4rem 0;margin-top:2rem;border-top:1px solid rgba(255,255,255,0.03)}
+.footer-inner{display:flex;gap:1rem;align-items:center;justify-content:space-between}
+.footer-left{display:flex;flex-direction:column}
+.brand-footer{display:flex;align-items:center;gap:0.5rem;font-weight:700}
+.brand-footer .brand-name{font-size:1rem}
+.footer-links{display:flex;gap:1rem}
+.footer-links a{color:inherit;text-decoration:none}
+.footer-contact .muted a{color:inherit;text-decoration:underline}
+
+@media (max-width:760px){
+	.footer-inner{flex-direction:column;align-items:flex-start;gap:0.5rem}
+	.footer-links{flex-wrap:wrap}
+}
+
+/* Home page scoped appearance: light background and blue text for headings/paragraphs only */
+.home-page{background:#ffffff}
+.home-page h1,
+.home-page h2,
+.home-page h3,
+.home-page p,
+.home-page .hero-sub,
+.home-page .hero-title{
+  color:#0b6ef6; /* blue text for homepage content */
+}
+
+
