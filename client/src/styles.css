@@ -63,7 +63,7 @@ img{max-width:100%;height:auto;display:block}
 .site-header{background:linear-gradient(90deg,#071028, #081427);color:#fff;padding:0.6rem 0;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
 .header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:0.6rem;cursor:pointer}
-.logo{font-size:1.6rem}
+.logo{height:32px;width:auto;display:block}
 .brand-name{font-weight:700;font-size:1.1rem}
 .header-search{display:flex;gap:0.5rem;align-items:center}
 .header-search input{padding:0.5rem 0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:inherit;min-width:260px}

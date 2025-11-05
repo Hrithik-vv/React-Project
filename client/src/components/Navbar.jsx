@@ -22,8 +22,8 @@ export default function Navbar(){
     <header className="site-header">
       <div className="container header-inner">
         <div className="brand" onClick={()=>navigate('/') }>
-          <div className="logo" ></div>
-          <div className="brand-name">MovieVerse</div>
+          <img src="/img/ChatGPT Image Nov 5, 2025, 11_37_11 AM.png" alt="MovieVerse" className="logo" />
+         
         </div>
 
         <form onSubmit={onSearch} className="header-search">
